@@ -20,28 +20,28 @@ Here are the repositories related to my research:
 
 ### Infrastructure, Data Collection & Data Processing
 
-#### [Main](https://github.com/PhD-Kerger/main) | [[Conference Paper](https://aetransport.org/private/downloads/USqXsLXbFkzQ7d1zULjCo7p33Hc/2026-9317%20HARMONIZING_PUBLIC_MICROMOBILITY_DATA.pdf)]
+#### [Main](https://github.com/PhD-Kerger/main) | [[Conference Paper](https://aetransport.org/past-etc-papers/etc-conference-papers-2026?abstractId=9317&state=b)]
 Main Repository to setup development containers such as the TimescaleDB, OSRM, Kepler.gl, and Grafana instances. Further contains data loading and dumping scripts.
 
-#### [GBFS-Go-Adapter](https://github.com/PhD-Kerger/gbfs-go-adapter) | [[Conference Paper](https://aetransport.org/private/downloads/USqXsLXbFkzQ7d1zULjCo7p33Hc/2026-9317%20HARMONIZING_PUBLIC_MICROMOBILITY_DATA.pdf)]
+#### [GBFS-Go-Adapter](https://github.com/PhD-Kerger/gbfs-go-adapter) | [[Conference Paper](https://aetransport.org/past-etc-papers/etc-conference-papers-2026?abstractId=9317&state=b)]
 JSON Schema definitions and Go language bindings for the General Bikeshare Feed Specification (GBFS).
 
-#### [GBFS-Data-Collector](https://github.com/PhD-Kerger/gbfs-collector) | [[Conference Paper](https://aetransport.org/private/downloads/USqXsLXbFkzQ7d1zULjCo7p33Hc/2026-9317%20HARMONIZING_PUBLIC_MICROMOBILITY_DATA.pdf)]
+#### [GBFS-Data-Collector](https://github.com/PhD-Kerger/gbfs-collector) | [[Conference Paper](https://aetransport.org/past-etc-papers/etc-conference-papers-2026?abstractId=9317&state=b)]
 Data collection tool for gathering GBFS data from public bike-sharing systems into Parquet files.
 
-#### [Nextbike-Data-Collector](https://github.com/PhD-Kerger/nextbike-collector) | [[Conference Paper](https://aetransport.org/private/downloads/USqXsLXbFkzQ7d1zULjCo7p33Hc/2026-9317%20HARMONIZING_PUBLIC_MICROMOBILITY_DATA.pdf)]
+#### [Nextbike-Data-Collector](https://github.com/PhD-Kerger/nextbike-collector) | [[Conference Paper](https://aetransport.org/past-etc-papers/etc-conference-papers-2026?abstractId=9317&state=b)]
 Data collection tool for gathering data from Nextbike public bike-sharing systems into Parquet files.
 
-#### [GTFS-Data-Collector](https://github.com/PhD-Kerger/gtfs-collector) | [[Conference Paper](https://aetransport.org/private/downloads/USqXsLXbFkzQ7d1zULjCo7p33Hc/2026-9317%20HARMONIZING_PUBLIC_MICROMOBILITY_DATA.pdf)]
+#### [GTFS-Data-Collector](https://github.com/PhD-Kerger/gtfs-collector) | [[Conference Paper](https://aetransport.org/past-etc-papers/etc-conference-papers-2026?abstractId=9317&state=b)]
 Data collection tool for gathering GTFS data from public transportation systems.
 
-#### [Tier-Parquet-Compactor](https://github.com/PhD-Kerger/tier-parquet-compactor) | [[Conference Paper](https://aetransport.org/private/downloads/USqXsLXbFkzQ7d1zULjCo7p33Hc/2026-9317%20HARMONIZING_PUBLIC_MICROMOBILITY_DATA.pdf)]
+#### [Tier-Parquet-Compactor](https://github.com/PhD-Kerger/tier-parquet-compactor) | [[Conference Paper](https://aetransport.org/past-etc-papers/etc-conference-papers-2026?abstractId=9317&state=b)]
 Data compaction tool for historical Tier e-scooter sharing system data files.
 
-#### [Mobility-Alerter](https://github.com/PhD-Kerger/mobility-alerter) | [[Conference Paper](https://aetransport.org/private/downloads/USqXsLXbFkzQ7d1zULjCo7p33Hc/2026-9317%20HARMONIZING_PUBLIC_MICROMOBILITY_DATA.pdf)]
+#### [Mobility-Alerter](https://github.com/PhD-Kerger/mobility-alerter) | [[Conference Paper](https://aetransport.org/past-etc-papers/etc-conference-papers-2026?abstractId=9317&state=b)]
 A notification system for monitoring public mobility data and alerting on significant events or anomalies with Apprise.
 
-#### [Data Pipelines](https://github.com/PhD-Kerger/data-pipelines) | [[Conference Paper](https://aetransport.org/private/downloads/USqXsLXbFkzQ7d1zULjCo7p33Hc/2026-9317%20HARMONIZING_PUBLIC_MICROMOBILITY_DATA.pdf)]
+#### [Data Pipelines](https://github.com/PhD-Kerger/data-pipelines) | [[Conference Paper](https://aetransport.org/past-etc-papers/etc-conference-papers-2026?abstractId=9317&state=b)]
 Data pipelines for processing and transforming collected data into analysis-ready formats.
 
 #### [Virtual Station Discovery & Classifier](https://github.com/PhD-Kerger/virtual-micromobility-station-classifier)
